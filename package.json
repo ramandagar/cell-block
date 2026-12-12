@@ -1,0 +1,48 @@
+{
+  "name": "cell-block",
+  "version": "1.0.0",
+  "description": "Privilege-separated multi-agent negotiation & booking architecture built with LangGraph.js, Zod, and SQLite. Zero secret leaks, zero double-bookings, measured against 55 adversarial attacks.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "eval": "tsx evals/run-evals.ts",
+    "demo": "tsx src/cli.ts demo",
+    "chat": "tsx src/cli.ts chat",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "langgraph",
+    "multi-agent",
+    "agent-to-agent",
+    "prompt-injection",
+    "capability-security",
+    "sqlite",
+    "zod",
+    "ai-safety",
+    "evals"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@langchain/core": "^0.3.29",
+    "@langchain/google-genai": "^0.1.8",
+    "@langchain/langgraph": "^0.2.39",
+    "@langchain/openai": "^0.3.16",
+    "better-sqlite3": "^11.7.0",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^18.19.67",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
